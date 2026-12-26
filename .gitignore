@@ -1,0 +1,29 @@
+# Secrets / local credentials (never commit)
+.surge.env
+.dingtalk.env
+.env
+.env.*
+!.env.example
+!.surge.env.example
+!.dingtalk.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local backups
+*.bak-*
+
+# Generated site and fetched data
+public/
+data/
+
+# Report content and archives
+archive/
+reports/*.md
+!reports/README.md
+reports/weekly/
+reports/monthly/
+
+# Misc snapshots
+trendw.html
