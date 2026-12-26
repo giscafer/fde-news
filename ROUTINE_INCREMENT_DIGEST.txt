@@ -1,0 +1,6 @@
+周报/月报增量（授权 t58u / t59u / pt58u / pt59u）：站点支持 FDE 周报与月度汇总，形态参考 aihot.news 周报/月报的结构（总述 + 分栏精选），内容与品牌保持 FDE，不搬用 aihot 正文。
+
+节奏：周报覆盖上一 ISO 周（周一至周日），随后周一约 10:00 Asia/Shanghai 产出，键 YYYY-Www，源 reports/weekly/YYYY-Www.md，页 https://fde-news.surge.sh/weekly/YYYY-Www.html 与索引 /weekly.html。月报覆盖上一历月，每月 1 日约 10:30 Asia/Shanghai 产出，键 YYYY-MM，源 reports/monthly/YYYY-MM.md，页 /monthly/YYYY-MM.html 与索引 /monthly.html。窗口内缺日报则在编辑说明注明并继续，不补造。构建：python3 build_site.py；部署：SKIP_LEADERBOARD_FETCH=1 SKIP_HOT_FETCH=1 SKIP_APPS_FETCH=1 bash deploy_surge.sh。
+
+硬规则：周报/月报禁止运行 push_dingtalk.py，禁止向钉钉推送；只做站点与对话汇报。日报钉钉流程保持不变，且不得被本任务触发。执行 prompt 见 PROMPT-weekly.md / PROMPT-monthly.md。
+authorized_by: t58u / t59u / pt58u / pt59u

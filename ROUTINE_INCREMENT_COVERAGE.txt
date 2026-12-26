@@ -1,0 +1,2 @@
+热点必扫增量（授权 t54u / pt54u，优先项 1～4）：① 协议与互操作层（有则收）——MCP 规范/changelog、Agent Skills、AG-UI、A2A、Open Responses 等，有高价值变更写正文条、主栏唯一。② 评测/可观测/成本（有则收）——Agent eval、tracing、o11y、运行时/推理成本，优先「工具与工程实践」，论文级放「相关论文」。③ 国内 Agent 工作台（强制扫源、有则收）——除 Cursor/Claude Code 外须扫通义/豆包/文心/Kimi 等真实官方发布，有料写入「工具与工程实践」或「大模型」；无新闻不写空条目。④ 会议日历化——近窗必扫国内 Data+AI/企业大模型峰会（如 DACon）、国际 Agent/MCP 向大会（如 AGNTCon+MCPCon）、国内云厂商开发者大会；会后 7 天内跟进官方回顾/录像/幻灯可验证要点；同一会议主栏唯一、不写营销通稿。不新增第 11 栏；固定关注状态板暂不扩 Microsoft。
+authorized_by: t54u / pt54u

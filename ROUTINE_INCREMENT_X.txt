@@ -1,0 +1,4 @@
+早报热点必扫增量（授权 t55u / pt55u）：在写十栏前用 Bot 侧公开 X 读接口（search_posts_all / search_news / get_posts_counts_recent / get_trends_by_woeid 等）扫 AI Agent、MCP、Claude Code、Codex、ADK、coding agent 等热度，用于发现漏报爆款、校正 Top3/排序与「社区在吵什么」信号；不替代官方/权威链接作事实来源，不新增第 11 栏、不贴整页热搜。
+红线（硬失败）：早报、钉钉、编辑说明、状态板与站点可见文案不得出现运行者/用户个人 X 账号任何信息（用户名、主页、关注/粉丝、书签、主时间线、私信、点赞、列表、登录态痕迹等）；禁止依赖用户已登录 X 插件下的个人数据，只用公开读接口。
+详见 PROMPT.md 步骤 0「X 热度信号」与「约束」红线重申；template.md 编辑说明可点「含 X 热度选题」。
+authorized_by: t55u / pt55u
